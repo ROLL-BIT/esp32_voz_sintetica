@@ -115,7 +115,7 @@ O sketch abaixo demonstra como inicializar o amplificador I2S MAX98357A, configu
 ```cpp
 #include <Arduino.h>
 #include <driver/i2s.h>
-#include <BiaVozCompletaV5.h>
+#include <esp32_voz_sintetica.h>
 
 // Pinos do amplificador I2S (MAX98357A)
 #define SPK_LRC   7
